@@ -1,0 +1,6 @@
+{
+  "name": "VNM Lite — Bảng Theo Dõi Thị Trường Nhóm",
+  "description": "Bảng điều khiển theo dõi thị trường chứng khoán Việt Nam phiên bản tinh gọn dành cho chia sẻ nhóm: Toàn cảnh thị trường, Chuỗi nhóm ngành, Luân chuyển dòng tiền (RRG) và Rổ VN30.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
